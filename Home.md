@@ -1,3 +1,2 @@
-Bienvenue sur le Wiki de la console à 5 euros!
+Bienvenue sur le Wiki de la console Kitco!
 
-  C'est ici le point d'entrée du projet.
